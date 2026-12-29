@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Could you check order 482-1?",
+    "order": null,
+    "previous": null,
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "When will it arrive?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "eta",
+    "before": "status",
+    "after": "eta"
+  },
+  {
+    "text": "What about Order 7316?",
+    "order": "4821",
+    "previous": "eta",
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "Can you try again?",
+    "order": "7316",
+    "previous": "status",
+    "expected": "retry",
+    "before": "retry",
+    "after": "retry"
+  },
+  {
+    "text": "Is the box still on the way?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "Do you have a delivery window?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "eta",
+    "before": "status",
+    "after": "eta"
+  },
+  {
+    "text": "Could you run that lookup once more?",
+    "order": "7316",
+    "previous": "status",
+    "expected": "retry",
+    "before": "retry",
+    "after": "retry"
+  },
+  {
+    "text": "I want to return the item.",
+    "order": "4821",
+    "previous": "eta",
+    "expected": "other",
+    "before": "other",
+    "after": "other"
+  },
+  {
+    "text": "Can I change my shipping address?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "other",
+    "before": "status",
+    "after": "other"
+  },
+  {
+    "text": "Track package number 7316.",
+    "order": null,
+    "previous": null,
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "What day is it coming?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "eta",
+    "before": "status",
+    "after": "eta"
+  },
+  {
+    "text": "How much does the item cost?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "other",
+    "before": "status",
+    "after": "other"
+  }
+]

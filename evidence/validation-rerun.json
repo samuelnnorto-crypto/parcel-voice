@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Please locate shipment 4821 for me.",
+    "order": null,
+    "previous": null,
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "Has my parcel shipped yet?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "Could I get an update on 7316?",
+    "order": "4821",
+    "previous": "eta",
+    "expected": "status",
+    "before": "status",
+    "after": "status"
+  },
+  {
+    "text": "Which day should I stay home to sign for it?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "eta",
+    "before": "status",
+    "after": "eta"
+  },
+  {
+    "text": "Is there an estimated arrival time?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "eta",
+    "before": "eta",
+    "after": "eta"
+  },
+  {
+    "text": "Will it get here by tomorrow?",
+    "order": "4821",
+    "previous": "status",
+    "expected": "eta",
+    "before": "status",
+    "after": "eta"
+  },
+  {
+    "text": "Give it another shot.",
+    "order": "7316",
+    "previous": "status",
+    "expected": "retry",
+    "before": "retry",
+    "after": "retry"
+  },
+  {
+    "text": "Would you mind trying that again?",
+    "order": "7316",
+    "previous": "status",
+    "expected": "retry",
+    "before": "retry",
+    "after": "retry"
+  },
+  {
+    "text": "Retry the last request, please.",
+    "order": "7316",
+    "previous": "eta",
+    "expected": "retry",
+    "before": "retry",
+    "after": "retry"
+  },
+  {
+    "text": "Is your store open on weekends?",
+    "order": null,
+    "previous": null,
+    "expected": "other",
+    "before": "other",
+    "after": "other"
+  },
+  {
+    "text": "Please cancel this purchase.",
+    "order": "7316",
+    "previous": "status",
+    "expected": "other",
+    "before": "other",
+    "after": "other"
+  },
+  {
+    "text": "Can I speak with someone about a missing receipt?",
+    "order": "4821",
+    "previous": "eta",
+    "expected": "other",
+    "before": "status",
+    "after": "other"
+  }
+]

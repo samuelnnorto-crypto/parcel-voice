@@ -1,0 +1,74 @@
+[
+  {
+    "transcript": "Could you check order 482-1?",
+    "intent": "status",
+    "order_id": "4821",
+    "source": "spoken",
+    "tool": "lookup_order",
+    "outcome": "ok",
+    "status": "In transit",
+    "eta": null,
+    "reply": "It's on its way. The package has left the warehouse.",
+    "wording": "model",
+    "script": "Could you check order four eight two one?",
+    "timing_ms": {
+      "stt": 391,
+      "agent": 1266,
+      "tts": 2922
+    }
+  },
+  {
+    "transcript": "When will it arrive?",
+    "intent": "eta",
+    "order_id": "4821",
+    "source": "context",
+    "tool": "lookup_order",
+    "outcome": "ok",
+    "status": "In transit",
+    "eta": "Friday, 2–4 PM",
+    "reply": "It's due on Friday, between two and four P.M.",
+    "wording": "model",
+    "script": "When will it arrive?",
+    "timing_ms": {
+      "stt": 312,
+      "agent": 1078,
+      "tts": 3031
+    }
+  },
+  {
+    "transcript": "What about Order 7316?",
+    "intent": "status",
+    "order_id": "7316",
+    "source": "spoken",
+    "tool": "lookup_order",
+    "outcome": "timeout",
+    "status": null,
+    "eta": null,
+    "reply": "I couldn't reach the carrier. I don't have an update for this order. Shall I retry?",
+    "wording": "guard",
+    "script": "What about order seven three one six?",
+    "timing_ms": {
+      "stt": 297,
+      "agent": 234,
+      "tts": 4156
+    }
+  },
+  {
+    "transcript": "Can you try again?",
+    "intent": "retry",
+    "order_id": "7316",
+    "source": "retry",
+    "tool": "lookup_order",
+    "outcome": "ok",
+    "status": "Ready for pickup",
+    "eta": null,
+    "reply": "You can pick it up now at the Oak Street counter.",
+    "wording": "model",
+    "script": "Can you try again?",
+    "timing_ms": {
+      "stt": 329,
+      "agent": 765,
+      "tts": 2625
+    }
+  }
+]

@@ -1,0 +1,31 @@
+1
+00:00:00,320 --> 00:00:02,767
+Customer  |  Could you check order 4821?
+
+2
+00:00:03,297 --> 00:00:07,007
+Assistant  |  It’s on its way. The package has left the warehouse.
+
+3
+00:00:07,107 --> 00:00:08,766
+Customer  |  When will it arrive?
+
+4
+00:00:09,296 --> 00:00:13,112
+Assistant  |  It’s due on Friday, between two and four PM.
+
+5
+00:00:13,212 --> 00:00:15,833
+Customer  |  What about order 7316?
+
+6
+00:00:16,513 --> 00:00:21,689
+Assistant  |  I couldn’t reach the carrier. I don’t have an update for this order. Shall I retry?
+
+7
+00:00:21,789 --> 00:00:23,337
+Customer  |  Can you try again?
+
+8
+00:00:23,867 --> 00:00:27,196
+Assistant  |  You can pick it up now at the Oak Street counter.
